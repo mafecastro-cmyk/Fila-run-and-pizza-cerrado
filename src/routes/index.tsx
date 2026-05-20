@@ -175,10 +175,10 @@ function Index() {
             <h2 className="text-editorial text-5xl md:text-7xl mt-4 text-center">
               Información del <span className="text-editorial-italic">evento</span>
             </h2>
-            <span className="barretta barretta-neon-outline mt-8">Gracias por tu participación</span>
-            <p className="mt-6 text-[var(--slate-black)]/70 text-base md:text-lg text-center max-w-xl">
+            <p className="mt-8 text-editorial-italic text-[var(--slate-black)]/60 text-lg md:text-xl text-center max-w-xl">
               Las inscripciones para este evento han finalizado
             </p>
+            <span className="barretta barretta-neon-outline mt-6">Gracias por tu participación</span>
           </div>
 
           <div className="relative grid grid-cols-1 md:grid-cols-3 reveal-up neon-grid-top mt-12 md:mt-16">
