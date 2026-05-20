@@ -5,7 +5,6 @@ import filaNeon from "@/assets/fila-neon-logo.png";
 const links = [
   { label: "Evento", href: "#evento" },
   { label: "After Run", href: "#after" },
-  { label: "Inscripción", href: "#inscripcion" },
   { label: "Productos", href: "#productos" },
 ];
 
@@ -49,9 +48,6 @@ export function Nav() {
             </li>
           ))}
         </ul>
-        <a href="#inscripcion" className="cta-pill cta-pill-red text-[10px] py-2.5 px-5">
-          Inscríbete
-        </a>
       </nav>
     </header>
   );
