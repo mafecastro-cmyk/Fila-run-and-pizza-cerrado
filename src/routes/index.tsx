@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useEffect } from "react";
 import { Nav, FilaMark } from "@/components/Nav";
 import { FilaStripes } from "@/components/FilaStripes";
-import { RegistrationForm } from "@/components/RegistrationForm";
+
 import { Toaster } from "@/components/ui/sonner";
 import { useReveal } from "@/hooks/use-reveal";
 import heroImg from "@/assets/hero-runners.jpg";
@@ -170,17 +170,18 @@ function Index() {
       {/* EVENT INFORMATION */}
       <section className="relative bg-[var(--heritage)] border-t border-[var(--slate-black)]/10 py-20 md:py-32 overflow-hidden">
         <div className="relative mx-auto max-w-[1680px] px-6 md:px-10">
-          <div className="flex items-end justify-between mb-16 reveal-up">
-            <div>
-              <span className="label-tech text-[var(--fila-red)]">Detalles</span>
-              <h2 className="text-editorial text-5xl md:text-7xl mt-4">
-                Información del <span className="text-editorial-italic">evento</span>
-              </h2>
-            </div>
-            <span className="barretta barretta-neon-outline hidden md:inline-flex">Cupos limitados</span>
+          <div className="flex flex-col items-center mb-8 reveal-up">
+            <span className="label-tech text-[var(--fila-red)]">Detalles</span>
+            <h2 className="text-editorial text-5xl md:text-7xl mt-4 text-center">
+              Información del <span className="text-editorial-italic">evento</span>
+            </h2>
+            <span className="barretta barretta-neon-outline mt-8">Gracias por tu participación</span>
+            <p className="mt-6 text-[var(--slate-black)]/70 text-base md:text-lg text-center max-w-xl">
+              Las inscripciones para este evento han finalizado
+            </p>
           </div>
 
-          <div className="relative grid grid-cols-1 md:grid-cols-3 reveal-up neon-grid-top">
+          <div className="relative grid grid-cols-1 md:grid-cols-3 reveal-up neon-grid-top mt-12 md:mt-16">
             <InfoCell label="Fecha" value="21 de mayo" sub="2026" />
             <InfoCell label="Hora" value="6:00 PM" />
             <InfoCell label="Lugar" value="Plaza TAF" sub="Costa del Este, Panamá" last />
@@ -225,36 +226,6 @@ function Index() {
           </div>
         </div>
 
-      </section>
-
-
-      {/* REGISTRATION */}
-      <section
-        id="inscripcion"
-        className="relative bg-[var(--slate-black)] text-heritage pt-20 md:pt-28 pb-20 md:pb-28 overflow-hidden"
-      >
-        <div className="mx-auto max-w-[1280px] px-6 md:px-10 relative">
-          <div className="grid grid-cols-12 gap-6 mb-12 md:mb-14 reveal-up">
-            <div className="col-span-12 lg:col-span-6">
-              <span className="label-tech text-[var(--fila-red)]">Formulario de inscripción</span>
-              <h2 className="text-editorial text-heritage text-5xl md:text-6xl lg:text-7xl mt-4 leading-[0.95]">
-                Inscríbete al
-                <br />
-                <span className="text-editorial-italic">Run &amp; Pizza.</span>
-              </h2>
-            </div>
-            <div className="col-span-12 lg:col-start-8 lg:col-span-5 flex items-end">
-              <p className="text-heritage/65 text-lg leading-relaxed">
-                Completa tus datos para asegurar tu cupo. Recibirás la confirmación con todos los
-                detalles del evento y un kit de bienvenida.
-              </p>
-            </div>
-          </div>
-
-          <div className="reveal-up">
-            <RegistrationForm />
-          </div>
-        </div>
       </section>
 
       {/* PRODUCTS */}
